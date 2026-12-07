@@ -1,0 +1,20 @@
+{
+  "name": "mermaid_py",
+  "package": "mermaid-py",
+  "version": "1.0.0",
+  "title": "مكتبة mermaid_py — مكتبة mermaid للغة APL للغة APL",
+  "description": "مكتبة mermaid للغة APL. كلمات عربية للغة APL تلف حزمة mermaid.",
+  "entry": "mermaid_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mermaid-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mermaid_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mermaid_py"
+}
